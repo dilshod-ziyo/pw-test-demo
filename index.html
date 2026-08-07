@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Piano Adventures 🎹</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>🎹 Piano Adventures</h1>
+    <p class="subtitle">Learn classic songs, one note at a time</p>
+  </header>
+
+  <main class="app-main">
+    <section class="song-panel" aria-label="Song list">
+      <h2>Choose a song</h2>
+      <div id="song-list" class="song-list"></div>
+    </section>
+
+    <section class="play-panel" aria-label="Player">
+      <div class="now-playing">
+        <div>
+          <h2 id="current-song-title">Pick a song to begin!</h2>
+          <p id="current-song-meta" class="meta"></p>
+        </div>
+        <div id="stars" class="stars" aria-label="Best score"></div>
+      </div>
+
+      <div class="progress-wrap">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+
+      <div id="banner" class="banner hidden"></div>
+
+      <div class="controls">
+        <button id="btn-listen" class="btn btn-secondary" disabled>▶️ Listen</button>
+        <button id="btn-practice" class="btn btn-primary" disabled>🎯 Practice</button>
+        <button id="btn-stop" class="btn btn-ghost" disabled>⏹ Stop</button>
+        <label class="tempo-label">
+          Tempo
+          <input id="tempo" type="range" min="60" max="160" value="100" />
+          <span id="tempo-value">100 bpm</span>
+        </label>
+      </div>
+
+      <div class="next-note" id="next-note-wrap">
+        <span class="next-note-label">Next note:</span>
+        <span id="next-note" class="next-note-value">–</span>
+      </div>
+
+      <div id="piano" class="piano" aria-label="Piano keyboard"></div>
+      <p class="hint">Tip: you can also play with your computer keyboard — the letters on the white keys!</p>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Made with ❤️ for a budding pianist</p>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
